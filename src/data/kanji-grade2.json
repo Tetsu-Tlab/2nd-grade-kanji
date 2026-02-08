@@ -1,0 +1,2521 @@
+{
+  "工": {
+    "readings_on": [
+      "こう",
+      "く",
+      "ぐ"
+    ],
+    "readings_kun": [],
+    "meanings": [
+      "Craft",
+      "Construction",
+      "Katakana E Radical (no. 48)"
+    ],
+    "strokes": 3
+  },
+  "刀": {
+    "readings_on": [
+      "とう"
+    ],
+    "readings_kun": [
+      "かたな",
+      "そり"
+    ],
+    "meanings": [
+      "Sword",
+      "Saber",
+      "Knife"
+    ],
+    "strokes": 2
+  },
+  "丸": {
+    "readings_on": [
+      "がん"
+    ],
+    "readings_kun": [
+      "まる",
+      "まる.める",
+      "まる.い"
+    ],
+    "meanings": [
+      "Round",
+      "Full (month)",
+      "Perfection",
+      "-ship",
+      "Pills",
+      "Make Round",
+      "Roll Up",
+      "Curl Up",
+      "Seduce",
+      "Explain Away"
+    ],
+    "strokes": 3
+  },
+  "才": {
+    "readings_on": [
+      "さい"
+    ],
+    "readings_kun": [],
+    "meanings": [
+      "Genius",
+      "Years Old",
+      "Cubic Shaku"
+    ],
+    "strokes": 3
+  },
+  "万": {
+    "readings_on": [
+      "まん",
+      "ばん"
+    ],
+    "readings_kun": [
+      "よろず"
+    ],
+    "meanings": [
+      "Ten Thousand",
+      "10,000"
+    ],
+    "strokes": 3
+  },
+  "今": {
+    "readings_on": [
+      "こん",
+      "きん"
+    ],
+    "readings_kun": [
+      "いま"
+    ],
+    "meanings": [
+      "Now"
+    ],
+    "strokes": 4
+  },
+  "元": {
+    "readings_on": [
+      "げん",
+      "がん"
+    ],
+    "readings_kun": [
+      "もと"
+    ],
+    "meanings": [
+      "Beginning",
+      "Former Time",
+      "Origin"
+    ],
+    "strokes": 4
+  },
+  "公": {
+    "readings_on": [
+      "こう",
+      "く"
+    ],
+    "readings_kun": [
+      "おおやけ"
+    ],
+    "meanings": [
+      "Public",
+      "Prince",
+      "Official",
+      "Governmental"
+    ],
+    "strokes": 4
+  },
+  "内": {
+    "readings_on": [
+      "ない",
+      "だい"
+    ],
+    "readings_kun": [
+      "うち"
+    ],
+    "meanings": [
+      "Inside",
+      "Within",
+      "Between",
+      "Among",
+      "House",
+      "Home"
+    ],
+    "strokes": 4
+  },
+  "分": {
+    "readings_on": [
+      "ぶん",
+      "ふん",
+      "ぶ"
+    ],
+    "readings_kun": [
+      "わ.ける",
+      "わ.け",
+      "わ.かれる",
+      "わ.かる",
+      "わ.かつ"
+    ],
+    "meanings": [
+      "Part",
+      "Minute Of Time",
+      "Segment",
+      "Share",
+      "Degree",
+      "One's Lot",
+      "Duty",
+      "Understand",
+      "Know",
+      "Rate",
+      "1%",
+      "Chances",
+      "Shaku/100"
+    ],
+    "strokes": 4
+  },
+  "切": {
+    "readings_on": [
+      "せつ",
+      "さい"
+    ],
+    "readings_kun": [
+      "き.る",
+      "-き.る",
+      "き.り",
+      "-き.り",
+      "-ぎ.り",
+      "き.れる",
+      "-き.れる",
+      "き.れ",
+      "-き.れ",
+      "-ぎ.れ"
+    ],
+    "meanings": [
+      "Cut",
+      "Cutoff",
+      "Be Sharp"
+    ],
+    "strokes": 4
+  },
+  "午": {
+    "readings_on": [
+      "ご"
+    ],
+    "readings_kun": [
+      "うま"
+    ],
+    "meanings": [
+      "Noon",
+      "Sign Of The Horse",
+      "11am-1pm",
+      "Seventh Sign Of Chinese Zodiac"
+    ],
+    "strokes": 4
+  },
+  "友": {
+    "readings_on": [
+      "ゆう"
+    ],
+    "readings_kun": [
+      "とも"
+    ],
+    "meanings": [
+      "Friend"
+    ],
+    "strokes": 4
+  },
+  "太": {
+    "readings_on": [
+      "たい",
+      "た"
+    ],
+    "readings_kun": [
+      "ふと.い",
+      "ふと.る"
+    ],
+    "meanings": [
+      "Plump",
+      "Thick",
+      "Big Around"
+    ],
+    "strokes": 4
+  },
+  "少": {
+    "readings_on": [
+      "しょう"
+    ],
+    "readings_kun": [
+      "すく.ない",
+      "すこ.し"
+    ],
+    "meanings": [
+      "Few",
+      "Little"
+    ],
+    "strokes": 4
+  },
+  "引": {
+    "readings_on": [
+      "いん"
+    ],
+    "readings_kun": [
+      "ひ.く",
+      "ひ.き",
+      "ひ.き-",
+      "-び.き",
+      "ひ.ける"
+    ],
+    "meanings": [
+      "Pull",
+      "Tug",
+      "Jerk",
+      "Admit",
+      "Install",
+      "Quote",
+      "Refer To"
+    ],
+    "strokes": 4
+  },
+  "心": {
+    "readings_on": [
+      "しん"
+    ],
+    "readings_kun": [
+      "こころ",
+      "-ごころ"
+    ],
+    "meanings": [
+      "Heart",
+      "Mind",
+      "Spirit",
+      "Heart Radical (no. 61)"
+    ],
+    "strokes": 4
+  },
+  "戸": {
+    "readings_on": [
+      "こ"
+    ],
+    "readings_kun": [
+      "と"
+    ],
+    "meanings": [
+      "Door",
+      "Counter For Houses",
+      "Door Radical (no. 63)"
+    ],
+    "strokes": 4
+  },
+  "方": {
+    "readings_on": [
+      "ほう"
+    ],
+    "readings_kun": [
+      "かた",
+      "-かた",
+      "-がた"
+    ],
+    "meanings": [
+      "Direction",
+      "Person",
+      "Alternative"
+    ],
+    "strokes": 4
+  },
+  "牛": {
+    "readings_on": [
+      "ぎゅう"
+    ],
+    "readings_kun": [
+      "うし"
+    ],
+    "meanings": [
+      "Cow"
+    ],
+    "strokes": 4
+  },
+  "父": {
+    "readings_on": [
+      "ふ"
+    ],
+    "readings_kun": [
+      "ちち"
+    ],
+    "meanings": [
+      "Father"
+    ],
+    "strokes": 4
+  },
+  "毛": {
+    "readings_on": [
+      "もう"
+    ],
+    "readings_kun": [
+      "け"
+    ],
+    "meanings": [
+      "Fur",
+      "Hair",
+      "Feather",
+      "Down"
+    ],
+    "strokes": 4
+  },
+  "止": {
+    "readings_on": [
+      "し"
+    ],
+    "readings_kun": [
+      "と.まる",
+      "-ど.まり",
+      "と.める",
+      "-と.める",
+      "-ど.め",
+      "とど.める",
+      "とど.め",
+      "とど.まる",
+      "や.める",
+      "や.む",
+      "-や.む",
+      "よ.す",
+      "-さ.す",
+      "-さ.し"
+    ],
+    "meanings": [
+      "Stop",
+      "Halt"
+    ],
+    "strokes": 4
+  },
+  "兄": {
+    "readings_on": [
+      "けい",
+      "きょう"
+    ],
+    "readings_kun": [
+      "あに"
+    ],
+    "meanings": [
+      "Elder Brother",
+      "Big Brother"
+    ],
+    "strokes": 5
+  },
+  "冬": {
+    "readings_on": [
+      "とう"
+    ],
+    "readings_kun": [
+      "ふゆ"
+    ],
+    "meanings": [
+      "Winter"
+    ],
+    "strokes": 5
+  },
+  "北": {
+    "readings_on": [
+      "ほく"
+    ],
+    "readings_kun": [
+      "きた"
+    ],
+    "meanings": [
+      "North"
+    ],
+    "strokes": 5
+  },
+  "半": {
+    "readings_on": [
+      "はん"
+    ],
+    "readings_kun": [
+      "なか.ば"
+    ],
+    "meanings": [
+      "Half",
+      "Middle",
+      "Odd Number",
+      "Semi-",
+      "Part-"
+    ],
+    "strokes": 5
+  },
+  "古": {
+    "readings_on": [
+      "こ"
+    ],
+    "readings_kun": [
+      "ふる.い",
+      "ふる-",
+      "-ふる.す"
+    ],
+    "meanings": [
+      "Old"
+    ],
+    "strokes": 5
+  },
+  "台": {
+    "readings_on": [
+      "だい",
+      "たい"
+    ],
+    "readings_kun": [
+      "うてな",
+      "われ",
+      "つかさ"
+    ],
+    "meanings": [
+      "Pedestal",
+      "A Stand",
+      "Counter For Machines And Vehicles"
+    ],
+    "strokes": 5
+  },
+  "外": {
+    "readings_on": [
+      "がい",
+      "げ"
+    ],
+    "readings_kun": [
+      "そと",
+      "ほか",
+      "はず.す",
+      "はず.れる",
+      "と-"
+    ],
+    "meanings": [
+      "Outside"
+    ],
+    "strokes": 5
+  },
+  "市": {
+    "readings_on": [
+      "し"
+    ],
+    "readings_kun": [
+      "いち"
+    ],
+    "meanings": [
+      "Market",
+      "City",
+      "Town"
+    ],
+    "strokes": 5
+  },
+  "広": {
+    "readings_on": [
+      "こう"
+    ],
+    "readings_kun": [
+      "ひろ.い",
+      "ひろ.まる",
+      "ひろ.める",
+      "ひろ.がる",
+      "ひろ.げる"
+    ],
+    "meanings": [
+      "Wide",
+      "Broad",
+      "Spacious"
+    ],
+    "strokes": 5
+  },
+  "母": {
+    "readings_on": [
+      "ぼ"
+    ],
+    "readings_kun": [
+      "はは",
+      "も"
+    ],
+    "meanings": [
+      "Mother"
+    ],
+    "strokes": 5
+  },
+  "用": {
+    "readings_on": [
+      "よう"
+    ],
+    "readings_kun": [
+      "もち.いる"
+    ],
+    "meanings": [
+      "Utilize",
+      "Business",
+      "Service",
+      "Use",
+      "Employ"
+    ],
+    "strokes": 5
+  },
+  "矢": {
+    "readings_on": [
+      "し"
+    ],
+    "readings_kun": [
+      "や"
+    ],
+    "meanings": [
+      "Dart",
+      "Arrow"
+    ],
+    "strokes": 5
+  },
+  "交": {
+    "readings_on": [
+      "こう"
+    ],
+    "readings_kun": [
+      "まじ.わる",
+      "まじ.える",
+      "ま.じる",
+      "まじ.る",
+      "ま.ざる",
+      "ま.ぜる",
+      "-か.う",
+      "か.わす",
+      "かわ.す",
+      "こもごも"
+    ],
+    "meanings": [
+      "Mingle",
+      "Mixing",
+      "Association",
+      "Coming & Going"
+    ],
+    "strokes": 6
+  },
+  "会": {
+    "readings_on": [
+      "かい",
+      "え"
+    ],
+    "readings_kun": [
+      "あ.う",
+      "あ.わせる",
+      "あつ.まる"
+    ],
+    "meanings": [
+      "Meeting",
+      "Meet",
+      "Party",
+      "Association",
+      "Interview",
+      "Join"
+    ],
+    "strokes": 6
+  },
+  "光": {
+    "readings_on": [
+      "こう"
+    ],
+    "readings_kun": [
+      "ひか.る",
+      "ひかり"
+    ],
+    "meanings": [
+      "Ray",
+      "Light"
+    ],
+    "strokes": 6
+  },
+  "同": {
+    "readings_on": [
+      "どう"
+    ],
+    "readings_kun": [
+      "おな.じ"
+    ],
+    "meanings": [
+      "Same",
+      "Agree",
+      "Equal"
+    ],
+    "strokes": 6
+  },
+  "回": {
+    "readings_on": [
+      "かい",
+      "え"
+    ],
+    "readings_kun": [
+      "まわ.る",
+      "-まわ.る",
+      "-まわ.り",
+      "まわ.す",
+      "-まわ.す",
+      "まわ.し-",
+      "-まわ.し",
+      "もとお.る",
+      "か.える"
+    ],
+    "meanings": [
+      "-times",
+      "Round",
+      "Game",
+      "Revolve",
+      "Counter For Occurrences"
+    ],
+    "strokes": 6
+  },
+  "多": {
+    "readings_on": [
+      "た"
+    ],
+    "readings_kun": [
+      "おお.い",
+      "まさ.に",
+      "まさ.る"
+    ],
+    "meanings": [
+      "Many",
+      "Frequent",
+      "Much"
+    ],
+    "strokes": 6
+  },
+  "当": {
+    "readings_on": [
+      "とう"
+    ],
+    "readings_kun": [
+      "あ.たる",
+      "あ.たり",
+      "あ.てる",
+      "あ.て",
+      "まさ.に",
+      "まさ.にべし"
+    ],
+    "meanings": [
+      "Hit",
+      "Right",
+      "Appropriate",
+      "Himself"
+    ],
+    "strokes": 6
+  },
+  "毎": {
+    "readings_on": [
+      "まい"
+    ],
+    "readings_kun": [
+      "ごと",
+      "-ごと.に"
+    ],
+    "meanings": [
+      "Every"
+    ],
+    "strokes": 6
+  },
+  "池": {
+    "readings_on": [
+      "ち"
+    ],
+    "readings_kun": [
+      "いけ"
+    ],
+    "meanings": [
+      "Pond",
+      "Cistern",
+      "Pool",
+      "Reservoir"
+    ],
+    "strokes": 6
+  },
+  "米": {
+    "readings_on": [
+      "べい",
+      "まい",
+      "めえとる"
+    ],
+    "readings_kun": [
+      "こめ",
+      "よね"
+    ],
+    "meanings": [
+      "Rice",
+      "Usa",
+      "Metre"
+    ],
+    "strokes": 6
+  },
+  "羽": {
+    "readings_on": [
+      "う"
+    ],
+    "readings_kun": [
+      "は",
+      "わ",
+      "はね"
+    ],
+    "meanings": [
+      "Feathers",
+      "Counter For Birds, Rabbits"
+    ],
+    "strokes": 6
+  },
+  "考": {
+    "readings_on": [
+      "こう"
+    ],
+    "readings_kun": [
+      "かんが.える",
+      "かんが.え"
+    ],
+    "meanings": [
+      "Consider",
+      "Think Over"
+    ],
+    "strokes": 6
+  },
+  "肉": {
+    "readings_on": [
+      "にく"
+    ],
+    "readings_kun": [
+      "しし"
+    ],
+    "meanings": [
+      "Meat"
+    ],
+    "strokes": 6
+  },
+  "自": {
+    "readings_on": [
+      "じ",
+      "し"
+    ],
+    "readings_kun": [
+      "みずか.ら",
+      "おの.ずから",
+      "おの.ずと"
+    ],
+    "meanings": [
+      "Oneself"
+    ],
+    "strokes": 6
+  },
+  "色": {
+    "readings_on": [
+      "しょく",
+      "しき"
+    ],
+    "readings_kun": [
+      "いろ"
+    ],
+    "meanings": [
+      "Color"
+    ],
+    "strokes": 6
+  },
+  "行": {
+    "readings_on": [
+      "こう",
+      "ぎょう",
+      "あん"
+    ],
+    "readings_kun": [
+      "い.く",
+      "ゆ.く",
+      "-ゆ.き",
+      "-ゆき",
+      "-い.き",
+      "-いき",
+      "おこな.う",
+      "おこ.なう"
+    ],
+    "meanings": [
+      "Going",
+      "Journey",
+      "Carry Out",
+      "Conduct",
+      "Act",
+      "Line",
+      "Row",
+      "Bank"
+    ],
+    "strokes": 6
+  },
+  "西": {
+    "readings_on": [
+      "せい",
+      "さい",
+      "す"
+    ],
+    "readings_kun": [
+      "にし"
+    ],
+    "meanings": [
+      "West",
+      "Spain"
+    ],
+    "strokes": 6
+  },
+  "何": {
+    "readings_on": [
+      "か"
+    ],
+    "readings_kun": [
+      "なに",
+      "なん",
+      "なに-",
+      "なん-"
+    ],
+    "meanings": [
+      "What"
+    ],
+    "strokes": 7
+  },
+  "体": {
+    "readings_on": [
+      "たい",
+      "てい"
+    ],
+    "readings_kun": [
+      "からだ",
+      "かたち"
+    ],
+    "meanings": [
+      "Body",
+      "Substance",
+      "Object",
+      "Reality",
+      "Counter For Images"
+    ],
+    "strokes": 7
+  },
+  "作": {
+    "readings_on": [
+      "さく",
+      "さ"
+    ],
+    "readings_kun": [
+      "つく.る",
+      "つく.り",
+      "-づく.り"
+    ],
+    "meanings": [
+      "Make",
+      "Production",
+      "Prepare",
+      "Build"
+    ],
+    "strokes": 7
+  },
+  "図": {
+    "readings_on": [
+      "ず",
+      "と"
+    ],
+    "readings_kun": [
+      "え",
+      "はか.る"
+    ],
+    "meanings": [
+      "Map",
+      "Drawing",
+      "Plan",
+      "Extraordinary",
+      "Audacious"
+    ],
+    "strokes": 7
+  },
+  "声": {
+    "readings_on": [
+      "せい",
+      "しょう"
+    ],
+    "readings_kun": [
+      "こえ",
+      "こわ-"
+    ],
+    "meanings": [
+      "Voice"
+    ],
+    "strokes": 7
+  },
+  "売": {
+    "readings_on": [
+      "ばい"
+    ],
+    "readings_kun": [
+      "う.る",
+      "う.れる"
+    ],
+    "meanings": [
+      "Sell"
+    ],
+    "strokes": 7
+  },
+  "弟": {
+    "readings_on": [
+      "てい",
+      "だい",
+      "で"
+    ],
+    "readings_kun": [
+      "おとうと"
+    ],
+    "meanings": [
+      "Younger Brother",
+      "Faithful Service To Elders"
+    ],
+    "strokes": 7
+  },
+  "形": {
+    "readings_on": [
+      "けい",
+      "ぎょう"
+    ],
+    "readings_kun": [
+      "かた",
+      "-がた",
+      "かたち",
+      "なり"
+    ],
+    "meanings": [
+      "Shape",
+      "Form",
+      "Style"
+    ],
+    "strokes": 7
+  },
+  "来": {
+    "readings_on": [
+      "らい",
+      "たい"
+    ],
+    "readings_kun": [
+      "く.る",
+      "きた.る",
+      "きた.す",
+      "き.たす",
+      "き.たる",
+      "き",
+      "こ"
+    ],
+    "meanings": [
+      "Come",
+      "Due",
+      "Next",
+      "Cause",
+      "Become"
+    ],
+    "strokes": 7
+  },
+  "社": {
+    "readings_on": [
+      "しゃ"
+    ],
+    "readings_kun": [
+      "やしろ"
+    ],
+    "meanings": [
+      "Company",
+      "Firm",
+      "Office",
+      "Association",
+      "Shrine"
+    ],
+    "strokes": 7
+  },
+  "角": {
+    "readings_on": [
+      "かく"
+    ],
+    "readings_kun": [
+      "かど",
+      "つの"
+    ],
+    "meanings": [
+      "Angle",
+      "Corner",
+      "Square",
+      "Horn",
+      "Antlers"
+    ],
+    "strokes": 7
+  },
+  "言": {
+    "readings_on": [
+      "げん",
+      "ごん"
+    ],
+    "readings_kun": [
+      "い.う",
+      "こと"
+    ],
+    "meanings": [
+      "Say",
+      "Word"
+    ],
+    "strokes": 7
+  },
+  "谷": {
+    "readings_on": [
+      "こく"
+    ],
+    "readings_kun": [
+      "たに",
+      "きわ.まる"
+    ],
+    "meanings": [
+      "Valley"
+    ],
+    "strokes": 7
+  },
+  "走": {
+    "readings_on": [
+      "そう"
+    ],
+    "readings_kun": [
+      "はし.る"
+    ],
+    "meanings": [
+      "Run"
+    ],
+    "strokes": 7
+  },
+  "近": {
+    "readings_on": [
+      "きん",
+      "こん"
+    ],
+    "readings_kun": [
+      "ちか.い"
+    ],
+    "meanings": [
+      "Near",
+      "Early",
+      "Akin",
+      "Tantamount"
+    ],
+    "strokes": 7
+  },
+  "里": {
+    "readings_on": [
+      "り"
+    ],
+    "readings_kun": [
+      "さと"
+    ],
+    "meanings": [
+      "Ri",
+      "Village",
+      "Parent's Home",
+      "League"
+    ],
+    "strokes": 7
+  },
+  "麦": {
+    "readings_on": [
+      "ばく"
+    ],
+    "readings_kun": [
+      "むぎ"
+    ],
+    "meanings": [
+      "Barley",
+      "Wheat"
+    ],
+    "strokes": 7
+  },
+  "地": {
+    "readings_on": [
+      "ち",
+      "じ"
+    ],
+    "readings_kun": [],
+    "meanings": [
+      "Ground",
+      "Earth"
+    ],
+    "strokes": 6
+  },
+  "京": {
+    "readings_on": [
+      "きょう",
+      "けい",
+      "きん"
+    ],
+    "readings_kun": [
+      "みやこ"
+    ],
+    "meanings": [
+      "Capital",
+      "10**16"
+    ],
+    "strokes": 8
+  },
+  "国": {
+    "readings_on": [
+      "こく"
+    ],
+    "readings_kun": [
+      "くに"
+    ],
+    "meanings": [
+      "Country"
+    ],
+    "strokes": 8
+  },
+  "夜": {
+    "readings_on": [
+      "や"
+    ],
+    "readings_kun": [
+      "よ",
+      "よる"
+    ],
+    "meanings": [
+      "Night",
+      "Evening"
+    ],
+    "strokes": 8
+  },
+  "妹": {
+    "readings_on": [
+      "まい"
+    ],
+    "readings_kun": [
+      "いもうと"
+    ],
+    "meanings": [
+      "Younger Sister"
+    ],
+    "strokes": 8
+  },
+  "姉": {
+    "readings_on": [
+      "し"
+    ],
+    "readings_kun": [
+      "あね",
+      "はは"
+    ],
+    "meanings": [
+      "Elder Sister"
+    ],
+    "strokes": 8
+  },
+  "店": {
+    "readings_on": [
+      "てん"
+    ],
+    "readings_kun": [
+      "みせ",
+      "たな"
+    ],
+    "meanings": [
+      "Store",
+      "Shop"
+    ],
+    "strokes": 8
+  },
+  "明": {
+    "readings_on": [
+      "めい",
+      "みょう",
+      "みん"
+    ],
+    "readings_kun": [
+      "あ.かり",
+      "あか.るい",
+      "あか.るむ",
+      "あか.らむ",
+      "あき.らか",
+      "あ.ける",
+      "-あ.け",
+      "あ.く",
+      "あ.くる",
+      "あ.かす"
+    ],
+    "meanings": [
+      "Bright",
+      "Light"
+    ],
+    "strokes": 8
+  },
+  "東": {
+    "readings_on": [
+      "とう"
+    ],
+    "readings_kun": [
+      "ひがし"
+    ],
+    "meanings": [
+      "East"
+    ],
+    "strokes": 8
+  },
+  "歩": {
+    "readings_on": [
+      "ほ",
+      "ぶ",
+      "ふ"
+    ],
+    "readings_kun": [
+      "ある.く",
+      "あゆ.む"
+    ],
+    "meanings": [
+      "Walk",
+      "Counter For Steps"
+    ],
+    "strokes": 8
+  },
+  "画": {
+    "readings_on": [
+      "が",
+      "かく",
+      "え",
+      "かい"
+    ],
+    "readings_kun": [
+      "えが.く",
+      "かく.する",
+      "かぎ.る",
+      "はかりごと",
+      "はか.る"
+    ],
+    "meanings": [
+      "Brush-stroke",
+      "Picture"
+    ],
+    "strokes": 8
+  },
+  "直": {
+    "readings_on": [
+      "ちょく",
+      "じき",
+      "じか"
+    ],
+    "readings_kun": [
+      "ただ.ちに",
+      "なお.す",
+      "-なお.す",
+      "なお.る",
+      "なお.き",
+      "す.ぐ"
+    ],
+    "meanings": [
+      "Straightaway",
+      "Honesty",
+      "Frankness",
+      "Fix",
+      "Repair"
+    ],
+    "strokes": 8
+  },
+  "知": {
+    "readings_on": [
+      "ち"
+    ],
+    "readings_kun": [
+      "し.る",
+      "し.らせる"
+    ],
+    "meanings": [
+      "Know",
+      "Wisdom"
+    ],
+    "strokes": 8
+  },
+  "長": {
+    "readings_on": [
+      "ちょう"
+    ],
+    "readings_kun": [
+      "なが.い",
+      "おさ"
+    ],
+    "meanings": [
+      "Long",
+      "Leader",
+      "Superior",
+      "Senior"
+    ],
+    "strokes": 8
+  },
+  "前": {
+    "readings_on": [
+      "ぜん"
+    ],
+    "readings_kun": [
+      "まえ",
+      "-まえ"
+    ],
+    "meanings": [
+      "In Front",
+      "Before"
+    ],
+    "strokes": 9
+  },
+  "南": {
+    "readings_on": [
+      "なん",
+      "な"
+    ],
+    "readings_kun": [
+      "みなみ"
+    ],
+    "meanings": [
+      "South"
+    ],
+    "strokes": 9
+  },
+  "室": {
+    "readings_on": [
+      "しつ"
+    ],
+    "readings_kun": [
+      "むろ"
+    ],
+    "meanings": [
+      "Room",
+      "Apartment",
+      "Chamber",
+      "Greenhouse",
+      "Cellar"
+    ],
+    "strokes": 9
+  },
+  "後": {
+    "readings_on": [
+      "ご",
+      "こう"
+    ],
+    "readings_kun": [
+      "のち",
+      "うし.ろ",
+      "うしろ",
+      "あと",
+      "おく.れる"
+    ],
+    "meanings": [
+      "Behind",
+      "Back",
+      "Later"
+    ],
+    "strokes": 9
+  },
+  "思": {
+    "readings_on": [
+      "し"
+    ],
+    "readings_kun": [
+      "おも.う",
+      "おもえら.く",
+      "おぼ.す"
+    ],
+    "meanings": [
+      "Think"
+    ],
+    "strokes": 9
+  },
+  "星": {
+    "readings_on": [
+      "せい",
+      "しょう"
+    ],
+    "readings_kun": [
+      "ほし",
+      "-ぼし"
+    ],
+    "meanings": [
+      "Star",
+      "Spot",
+      "Dot",
+      "Mark"
+    ],
+    "strokes": 9
+  },
+  "活": {
+    "readings_on": [
+      "かつ"
+    ],
+    "readings_kun": [
+      "い.きる",
+      "い.かす",
+      "い.ける"
+    ],
+    "meanings": [
+      "Lively",
+      "Resuscitation",
+      "Being Helped",
+      "Living"
+    ],
+    "strokes": 9
+  },
+  "海": {
+    "readings_on": [
+      "かい"
+    ],
+    "readings_kun": [
+      "うみ"
+    ],
+    "meanings": [
+      "Sea",
+      "Ocean"
+    ],
+    "strokes": 9
+  },
+  "点": {
+    "readings_on": [
+      "てん"
+    ],
+    "readings_kun": [
+      "つ.ける",
+      "つ.く",
+      "た.てる",
+      "さ.す",
+      "とぼ.す",
+      "とも.す",
+      "ぼち"
+    ],
+    "meanings": [
+      "Spot",
+      "Point",
+      "Mark",
+      "Speck",
+      "Decimal Point"
+    ],
+    "strokes": 9
+  },
+  "科": {
+    "readings_on": [
+      "か"
+    ],
+    "readings_kun": [],
+    "meanings": [
+      "Department",
+      "Course",
+      "Section"
+    ],
+    "strokes": 9
+  },
+  "茶": {
+    "readings_on": [
+      "ちゃ",
+      "さ"
+    ],
+    "readings_kun": [],
+    "meanings": [
+      "Tea"
+    ],
+    "strokes": 9
+  },
+  "食": {
+    "readings_on": [
+      "しょく",
+      "じき"
+    ],
+    "readings_kun": [
+      "く.う",
+      "く.らう",
+      "た.べる",
+      "は.む"
+    ],
+    "meanings": [
+      "Eat",
+      "Food"
+    ],
+    "strokes": 9
+  },
+  "首": {
+    "readings_on": [
+      "しゅ"
+    ],
+    "readings_kun": [
+      "くび"
+    ],
+    "meanings": [
+      "Neck",
+      "Counter For Songs And Poems"
+    ],
+    "strokes": 9
+  },
+  "夏": {
+    "readings_on": [
+      "か",
+      "が",
+      "げ"
+    ],
+    "readings_kun": [
+      "なつ"
+    ],
+    "meanings": [
+      "Summer"
+    ],
+    "strokes": 10
+  },
+  "家": {
+    "readings_on": [
+      "か",
+      "け"
+    ],
+    "readings_kun": [
+      "いえ",
+      "や",
+      "うち"
+    ],
+    "meanings": [
+      "House",
+      "Home",
+      "Family",
+      "Professional",
+      "Expert",
+      "Performer"
+    ],
+    "strokes": 10
+  },
+  "弱": {
+    "readings_on": [
+      "じゃく"
+    ],
+    "readings_kun": [
+      "よわ.い",
+      "よわ.る",
+      "よわ.まる",
+      "よわ.める"
+    ],
+    "meanings": [
+      "Weak",
+      "Frail"
+    ],
+    "strokes": 10
+  },
+  "時": {
+    "readings_on": [
+      "じ"
+    ],
+    "readings_kun": [
+      "とき",
+      "-どき"
+    ],
+    "meanings": [
+      "Time",
+      "Hour"
+    ],
+    "strokes": 10
+  },
+  "紙": {
+    "readings_on": [
+      "し"
+    ],
+    "readings_kun": [
+      "かみ"
+    ],
+    "meanings": [
+      "Paper"
+    ],
+    "strokes": 10
+  },
+  "記": {
+    "readings_on": [
+      "き"
+    ],
+    "readings_kun": [
+      "しる.す"
+    ],
+    "meanings": [
+      "Scribe",
+      "Account",
+      "Narrative"
+    ],
+    "strokes": 10
+  },
+  "通": {
+    "readings_on": [
+      "つう",
+      "つ"
+    ],
+    "readings_kun": [
+      "とお.る",
+      "とお.り",
+      "-とお.り",
+      "-どお.り",
+      "とお.す",
+      "とお.し",
+      "-どお.し",
+      "かよ.う"
+    ],
+    "meanings": [
+      "Traffic",
+      "Pass Through",
+      "Avenue",
+      "Commute",
+      "Counter For Letters, Notes, Documents, Etc."
+    ],
+    "strokes": 10
+  },
+  "高": {
+    "readings_on": [
+      "こう"
+    ],
+    "readings_kun": [
+      "たか.い",
+      "たか",
+      "-だか",
+      "たか.まる",
+      "たか.める"
+    ],
+    "meanings": [
+      "Tall",
+      "High",
+      "Expensive"
+    ],
+    "strokes": 10
+  },
+  "強": {
+    "readings_on": [
+      "きょう",
+      "ごう"
+    ],
+    "readings_kun": [
+      "つよ.い",
+      "つよ.まる",
+      "つよ.める",
+      "し.いる",
+      "こわ.い"
+    ],
+    "meanings": [
+      "Strong"
+    ],
+    "strokes": 11
+  },
+  "教": {
+    "readings_on": [
+      "きょう"
+    ],
+    "readings_kun": [
+      "おし.える",
+      "おそ.わる"
+    ],
+    "meanings": [
+      "Teach",
+      "Faith",
+      "Doctrine"
+    ],
+    "strokes": 11
+  },
+  "理": {
+    "readings_on": [
+      "り"
+    ],
+    "readings_kun": [
+      "ことわり"
+    ],
+    "meanings": [
+      "Logic",
+      "Arrangement",
+      "Reason",
+      "Justice",
+      "Truth"
+    ],
+    "strokes": 11
+  },
+  "組": {
+    "readings_on": [
+      "そ"
+    ],
+    "readings_kun": [
+      "く.む",
+      "くみ",
+      "-ぐみ"
+    ],
+    "meanings": [
+      "Association",
+      "Braid",
+      "Plait",
+      "Construct",
+      "Assemble",
+      "Unite",
+      "Cooperate",
+      "Grapple"
+    ],
+    "strokes": 11
+  },
+  "船": {
+    "readings_on": [
+      "せん"
+    ],
+    "readings_kun": [
+      "ふね",
+      "ふな-"
+    ],
+    "meanings": [
+      "Ship",
+      "Boat"
+    ],
+    "strokes": 11
+  },
+  "週": {
+    "readings_on": [
+      "しゅう"
+    ],
+    "readings_kun": [],
+    "meanings": [
+      "Week"
+    ],
+    "strokes": 11
+  },
+  "雪": {
+    "readings_on": [
+      "せつ"
+    ],
+    "readings_kun": [
+      "ゆき"
+    ],
+    "meanings": [
+      "Snow"
+    ],
+    "strokes": 11
+  },
+  "魚": {
+    "readings_on": [
+      "ぎょ"
+    ],
+    "readings_kun": [
+      "うお",
+      "さかな",
+      "-ざかな"
+    ],
+    "meanings": [
+      "Fish"
+    ],
+    "strokes": 11
+  },
+  "鳥": {
+    "readings_on": [
+      "ちょう"
+    ],
+    "readings_kun": [
+      "とり"
+    ],
+    "meanings": [
+      "Bird",
+      "Chicken"
+    ],
+    "strokes": 11
+  },
+  "黄": {
+    "readings_on": [
+      "こう",
+      "おう"
+    ],
+    "readings_kun": [
+      "き",
+      "こ-"
+    ],
+    "meanings": [
+      "Yellow"
+    ],
+    "strokes": 11
+  },
+  "黒": {
+    "readings_on": [
+      "こく"
+    ],
+    "readings_kun": [
+      "くろ",
+      "くろ.ずむ",
+      "くろ.い"
+    ],
+    "meanings": [
+      "Black"
+    ],
+    "strokes": 11
+  },
+  "馬": {
+    "readings_on": [
+      "ば"
+    ],
+    "readings_kun": [
+      "うま",
+      "うま-",
+      "ま"
+    ],
+    "meanings": [
+      "Horse"
+    ],
+    "strokes": 10
+  },
+  "場": {
+    "readings_on": [
+      "じょう",
+      "ちょう"
+    ],
+    "readings_kun": [
+      "ば"
+    ],
+    "meanings": [
+      "Location",
+      "Place"
+    ],
+    "strokes": 12
+  },
+  "朝": {
+    "readings_on": [
+      "ちょう"
+    ],
+    "readings_kun": [
+      "あさ"
+    ],
+    "meanings": [
+      "Morning",
+      "Dynasty",
+      "Regime",
+      "Epoch",
+      "Period",
+      "(north) Korea"
+    ],
+    "strokes": 12
+  },
+  "番": {
+    "readings_on": [
+      "ばん"
+    ],
+    "readings_kun": [
+      "つが.い"
+    ],
+    "meanings": [
+      "Turn",
+      "Number In A Series"
+    ],
+    "strokes": 12
+  },
+  "答": {
+    "readings_on": [
+      "とう"
+    ],
+    "readings_kun": [
+      "こた.える",
+      "こた.え"
+    ],
+    "meanings": [
+      "Solution",
+      "Answer"
+    ],
+    "strokes": 12
+  },
+  "絵": {
+    "readings_on": [
+      "かい",
+      "え"
+    ],
+    "readings_kun": [],
+    "meanings": [
+      "Picture",
+      "Drawing",
+      "Painting",
+      "Sketch"
+    ],
+    "strokes": 12
+  },
+  "買": {
+    "readings_on": [
+      "ばい"
+    ],
+    "readings_kun": [
+      "か.う"
+    ],
+    "meanings": [
+      "Buy"
+    ],
+    "strokes": 12
+  },
+  "道": {
+    "readings_on": [
+      "どう",
+      "とう"
+    ],
+    "readings_kun": [
+      "みち",
+      "いう"
+    ],
+    "meanings": [
+      "Road-way",
+      "Street",
+      "District",
+      "Journey",
+      "Course",
+      "Moral",
+      "Teachings"
+    ],
+    "strokes": 12
+  },
+  "間": {
+    "readings_on": [
+      "かん",
+      "けん"
+    ],
+    "readings_kun": [
+      "あいだ",
+      "ま",
+      "あい"
+    ],
+    "meanings": [
+      "Interval",
+      "Space"
+    ],
+    "strokes": 12
+  },
+  "雲": {
+    "readings_on": [
+      "うん"
+    ],
+    "readings_kun": [
+      "くも",
+      "-ぐも"
+    ],
+    "meanings": [
+      "Cloud"
+    ],
+    "strokes": 12
+  },
+  "数": {
+    "readings_on": [
+      "すう",
+      "す",
+      "さく",
+      "そく",
+      "しゅ"
+    ],
+    "readings_kun": [
+      "かず",
+      "かぞ.える",
+      "しばしば",
+      "せ.める",
+      "わずらわ.しい"
+    ],
+    "meanings": [
+      "Number",
+      "Strength",
+      "Fate",
+      "Law",
+      "Figures"
+    ],
+    "strokes": 13
+  },
+  "楽": {
+    "readings_on": [
+      "がく",
+      "らく",
+      "ごう"
+    ],
+    "readings_kun": [
+      "たの.しい",
+      "たの.しむ",
+      "この.む"
+    ],
+    "meanings": [
+      "Music",
+      "Comfort",
+      "Ease"
+    ],
+    "strokes": 13
+  },
+  "話": {
+    "readings_on": [
+      "わ"
+    ],
+    "readings_kun": [
+      "はな.す",
+      "はなし"
+    ],
+    "meanings": [
+      "Tale",
+      "Talk"
+    ],
+    "strokes": 13
+  },
+  "電": {
+    "readings_on": [
+      "でん"
+    ],
+    "readings_kun": [],
+    "meanings": [
+      "Electricity"
+    ],
+    "strokes": 13
+  },
+  "歌": {
+    "readings_on": [
+      "か"
+    ],
+    "readings_kun": [
+      "うた",
+      "うた.う"
+    ],
+    "meanings": [
+      "Song",
+      "Sing"
+    ],
+    "strokes": 14
+  },
+  "算": {
+    "readings_on": [
+      "さん"
+    ],
+    "readings_kun": [
+      "そろ"
+    ],
+    "meanings": [
+      "Calculate",
+      "Divining",
+      "Number",
+      "Abacus",
+      "Probability"
+    ],
+    "strokes": 14
+  },
+  "聞": {
+    "readings_on": [
+      "ぶん",
+      "もん"
+    ],
+    "readings_kun": [
+      "き.く",
+      "き.こえる"
+    ],
+    "meanings": [
+      "Hear",
+      "Ask",
+      "Listen"
+    ],
+    "strokes": 14
+  },
+  "語": {
+    "readings_on": [
+      "ご"
+    ],
+    "readings_kun": [
+      "かた.る",
+      "かた.らう"
+    ],
+    "meanings": [
+      "Word",
+      "Speech",
+      "Language"
+    ],
+    "strokes": 14
+  },
+  "読": {
+    "readings_on": [
+      "どく",
+      "とく",
+      "とう"
+    ],
+    "readings_kun": [
+      "よ.む",
+      "-よ.み"
+    ],
+    "meanings": [
+      "Read"
+    ],
+    "strokes": 14
+  },
+  "鳴": {
+    "readings_on": [
+      "めい"
+    ],
+    "readings_kun": [
+      "な.く",
+      "な.る",
+      "な.らす"
+    ],
+    "meanings": [
+      "Chirp",
+      "Cry",
+      "Bark",
+      "Sound",
+      "Ring",
+      "Echo",
+      "Honk"
+    ],
+    "strokes": 14
+  },
+  "線": {
+    "readings_on": [
+      "せん"
+    ],
+    "readings_kun": [
+      "すじ"
+    ],
+    "meanings": [
+      "Line",
+      "Track"
+    ],
+    "strokes": 15
+  },
+  "親": {
+    "readings_on": [
+      "しん"
+    ],
+    "readings_kun": [
+      "おや",
+      "おや-",
+      "した.しい",
+      "した.しむ"
+    ],
+    "meanings": [
+      "Parent",
+      "Intimacy",
+      "Relative",
+      "Familiarity",
+      "Dealer (cards)"
+    ],
+    "strokes": 16
+  },
+  "頭": {
+    "readings_on": [
+      "とう",
+      "ず",
+      "と"
+    ],
+    "readings_kun": [
+      "あたま",
+      "かしら",
+      "-がしら",
+      "かぶり"
+    ],
+    "meanings": [
+      "Head",
+      "Counter For Large Animals"
+    ],
+    "strokes": 16
+  },
+  "顔": {
+    "readings_on": [
+      "がん"
+    ],
+    "readings_kun": [
+      "かお"
+    ],
+    "meanings": [
+      "Face",
+      "Expression"
+    ],
+    "strokes": 18
+  },
+  "野": {
+    "readings_on": [
+      "や",
+      "しょ"
+    ],
+    "readings_kun": [
+      "の",
+      "の-"
+    ],
+    "meanings": [
+      "Plains",
+      "Field",
+      "Rustic",
+      "Civilian Life"
+    ],
+    "strokes": 11
+  },
+  "合": {
+    "readings_on": [
+      "ごう",
+      "がっ",
+      "かっ"
+    ],
+    "readings_kun": [
+      "あ.う",
+      "-あ.う",
+      "あ.い",
+      "あい-",
+      "-あ.い",
+      "-あい",
+      "あ.わす",
+      "あ.わせる",
+      "-あ.わせる"
+    ],
+    "meanings": [
+      "Fit",
+      "Suit",
+      "Join",
+      "0.1"
+    ],
+    "strokes": 6
+  },
+  "風": {
+    "readings_on": [
+      "ふう",
+      "ふ"
+    ],
+    "readings_kun": [
+      "かぜ",
+      "かざ-",
+      "-かぜ"
+    ],
+    "meanings": [
+      "Wind",
+      "Air",
+      "Style",
+      "Manner"
+    ],
+    "strokes": 9
+  },
+  "新": {
+    "readings_on": [
+      "しん"
+    ],
+    "readings_kun": [
+      "あたら.しい",
+      "あら.た",
+      "あら-",
+      "にい-"
+    ],
+    "meanings": [
+      "New"
+    ],
+    "strokes": 13
+  },
+  "寺": {
+    "readings_on": [
+      "じ"
+    ],
+    "readings_kun": [
+      "てら"
+    ],
+    "meanings": [
+      "Buddhist Temple"
+    ],
+    "strokes": 6
+  },
+  "岩": {
+    "readings_on": [
+      "がん"
+    ],
+    "readings_kun": [
+      "いわ"
+    ],
+    "meanings": [
+      "Boulder",
+      "Rock",
+      "Cliff"
+    ],
+    "strokes": 8
+  },
+  "帰": {
+    "readings_on": [
+      "き"
+    ],
+    "readings_kun": [
+      "かえ.る",
+      "かえ.す",
+      "おく.る",
+      "とつ.ぐ"
+    ],
+    "meanings": [
+      "Homecoming",
+      "Arrive At",
+      "Lead To",
+      "Result In"
+    ],
+    "strokes": 10
+  },
+  "春": {
+    "readings_on": [
+      "しゅん"
+    ],
+    "readings_kun": [
+      "はる"
+    ],
+    "meanings": [
+      "Springtime",
+      "Spring (season)"
+    ],
+    "strokes": 9
+  },
+  "昼": {
+    "readings_on": [
+      "ちゅう"
+    ],
+    "readings_kun": [
+      "ひる"
+    ],
+    "meanings": [
+      "Daytime",
+      "Noon"
+    ],
+    "strokes": 9
+  },
+  "晴": {
+    "readings_on": [
+      "せい"
+    ],
+    "readings_kun": [
+      "は.れる",
+      "は.れ",
+      "は.れ-",
+      "-ば.れ",
+      "は.らす"
+    ],
+    "meanings": [
+      "Clear Up"
+    ],
+    "strokes": 12
+  },
+  "秋": {
+    "readings_on": [
+      "しゅう"
+    ],
+    "readings_kun": [
+      "あき",
+      "とき"
+    ],
+    "meanings": [
+      "Autumn"
+    ],
+    "strokes": 9
+  },
+  "計": {
+    "readings_on": [
+      "けい"
+    ],
+    "readings_kun": [
+      "はか.る",
+      "はか.らう"
+    ],
+    "meanings": [
+      "Plot",
+      "Plan",
+      "Scheme",
+      "Measure"
+    ],
+    "strokes": 9
+  },
+  "園": {
+    "readings_on": [
+      "えん"
+    ],
+    "readings_kun": [
+      "その"
+    ],
+    "meanings": [
+      "Park",
+      "Garden",
+      "Yard",
+      "Farm"
+    ],
+    "strokes": 13
+  },
+  "曜": {
+    "readings_on": [
+      "よう"
+    ],
+    "readings_kun": [],
+    "meanings": [
+      "Weekday"
+    ],
+    "strokes": 18
+  },
+  "書": {
+    "readings_on": [
+      "しょ"
+    ],
+    "readings_kun": [
+      "か.く",
+      "-が.き",
+      "-がき"
+    ],
+    "meanings": [
+      "Write"
+    ],
+    "strokes": 10
+  },
+  "遠": {
+    "readings_on": [
+      "えん",
+      "おん"
+    ],
+    "readings_kun": [
+      "とお.い"
+    ],
+    "meanings": [
+      "Distant",
+      "Far"
+    ],
+    "strokes": 13
+  },
+  "門": {
+    "readings_on": [
+      "もん"
+    ],
+    "readings_kun": [
+      "かど",
+      "と"
+    ],
+    "meanings": [
+      "Gate",
+      "Counter For Cannons"
+    ],
+    "strokes": 8
+  },
+  "原": {
+    "readings_on": [
+      "げん"
+    ],
+    "readings_kun": [
+      "はら"
+    ],
+    "meanings": [
+      "Meadow",
+      "Original",
+      "Primitive",
+      "Field",
+      "Plain",
+      "Prairie",
+      "Tundra",
+      "Wilderness"
+    ],
+    "strokes": 10
+  },
+  "細": {
+    "readings_on": [
+      "さい"
+    ],
+    "readings_kun": [
+      "ほそ.い",
+      "ほそ.る",
+      "こま.か",
+      "こま.かい"
+    ],
+    "meanings": [
+      "Dainty",
+      "Get Thin",
+      "Taper",
+      "Slender",
+      "Narrow",
+      "Detailed",
+      "Precise"
+    ],
+    "strokes": 11
+  },
+  "弓": {
+    "readings_on": [
+      "きゅう"
+    ],
+    "readings_kun": [
+      "ゆみ"
+    ],
+    "meanings": [
+      "Bow",
+      "Bow (archery, Violin)"
+    ],
+    "strokes": 3
+  },
+  "汽": {
+    "readings_on": [
+      "き"
+    ],
+    "readings_kun": [],
+    "meanings": [
+      "Vapor",
+      "Steam"
+    ],
+    "strokes": 7
+  }
+}

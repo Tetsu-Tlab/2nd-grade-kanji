@@ -1,0 +1,1282 @@
+[
+  {
+    "kanji": "引",
+    "writing_sentence": "つなを （　）",
+    "writing_answer": "引く",
+    "reading_sentence": "つなを 引く",
+    "reading_answer": "ひく",
+    "word": "引く"
+  },
+  {
+    "kanji": "羽",
+    "writing_sentence": "とりが （　）を ひろげる",
+    "writing_answer": "羽",
+    "reading_sentence": "とりが 羽を ひろげる",
+    "reading_answer": "はね",
+    "word": "羽"
+  },
+  {
+    "kanji": "雲",
+    "writing_sentence": "しろい （　）が うかぶ",
+    "writing_answer": "雲",
+    "reading_sentence": "しろい 雲が うかぶ",
+    "reading_answer": "くも",
+    "word": "雲"
+  },
+  {
+    "kanji": "園",
+    "writing_sentence": "こう（　）で あそぶ",
+    "writing_answer": "園",
+    "reading_sentence": "こう園で あそぶ",
+    "reading_answer": "えん",
+    "word": "園"
+  },
+  {
+    "kanji": "遠",
+    "writing_sentence": "（　）の 山を みる",
+    "writing_answer": "遠く",
+    "reading_sentence": "遠くの 山を みる",
+    "reading_answer": "とおく",
+    "word": "遠く"
+  },
+  {
+    "kanji": "何",
+    "writing_sentence": "（　）を たべますか",
+    "writing_answer": "何",
+    "reading_sentence": "何を たべますか",
+    "reading_answer": "なに",
+    "word": "何"
+  },
+  {
+    "kanji": "科",
+    "writing_sentence": "（　）の じかん",
+    "writing_answer": "理科",
+    "reading_sentence": "理科の じかん",
+    "reading_answer": "りか",
+    "word": "理科"
+  },
+  {
+    "kanji": "夏",
+    "writing_sentence": "（　）やすみが くる",
+    "writing_answer": "夏",
+    "reading_sentence": "夏やすみが くる",
+    "reading_answer": "なつ",
+    "word": "夏"
+  },
+  {
+    "kanji": "家",
+    "writing_sentence": "（　）に かえる",
+    "writing_answer": "家",
+    "reading_sentence": "家に かえる",
+    "reading_answer": "いえ",
+    "word": "家"
+  },
+  {
+    "kanji": "歌",
+    "writing_sentence": "（　）を うたう",
+    "writing_answer": "歌",
+    "reading_sentence": "歌を うたう",
+    "reading_answer": "うた",
+    "word": "歌"
+  },
+  {
+    "kanji": "画",
+    "writing_sentence": "（　）を みる",
+    "writing_answer": "映画",
+    "reading_sentence": "映画を みる",
+    "reading_answer": "えいが",
+    "word": "映画"
+  },
+  {
+    "kanji": "回",
+    "writing_sentence": "くるくる （　）",
+    "writing_answer": "回る",
+    "reading_sentence": "くるくる 回る",
+    "reading_answer": "まわる",
+    "word": "回る"
+  },
+  {
+    "kanji": "会",
+    "writing_sentence": "ともだちに （　）",
+    "writing_answer": "会う",
+    "reading_sentence": "ともだちに 会う",
+    "reading_answer": "あう",
+    "word": "会う"
+  },
+  {
+    "kanji": "海",
+    "writing_sentence": "（　）に いく",
+    "writing_answer": "海",
+    "reading_sentence": "海に いく",
+    "reading_answer": "うみ",
+    "word": "海"
+  },
+  {
+    "kanji": "絵",
+    "writing_sentence": "（　）を かく",
+    "writing_answer": "絵",
+    "reading_sentence": "絵を かく",
+    "reading_answer": "え",
+    "word": "絵"
+  },
+  {
+    "kanji": "外",
+    "writing_sentence": "（　）で あそぶ",
+    "writing_answer": "外",
+    "reading_sentence": "外で あそぶ",
+    "reading_answer": "そと",
+    "word": "外"
+  },
+  {
+    "kanji": "角",
+    "writing_sentence": "（　）い はこ",
+    "writing_answer": "四角",
+    "reading_sentence": "四角い はこ",
+    "reading_answer": "しかく",
+    "word": "四角"
+  },
+  {
+    "kanji": "楽",
+    "writing_sentence": "（　）を きく",
+    "writing_answer": "音楽",
+    "reading_sentence": "音楽を きく",
+    "reading_answer": "おんがく",
+    "word": "音楽"
+  },
+  {
+    "kanji": "活",
+    "writing_sentence": "（　）が たのしい",
+    "writing_answer": "生活",
+    "reading_sentence": "生活が たのしい",
+    "reading_answer": "せいかつ",
+    "word": "生活"
+  },
+  {
+    "kanji": "間",
+    "writing_sentence": "（　）を まもる",
+    "writing_answer": "時間",
+    "reading_sentence": "時間を まもる",
+    "reading_answer": "じかん",
+    "word": "時間"
+  },
+  {
+    "kanji": "丸",
+    "writing_sentence": "（　） ボール",
+    "writing_answer": "丸い",
+    "reading_sentence": "丸い ボール",
+    "reading_answer": "まるい",
+    "word": "丸い"
+  },
+  {
+    "kanji": "岩",
+    "writing_sentence": "大きな （　）",
+    "writing_answer": "岩",
+    "reading_sentence": "大きな 岩",
+    "reading_answer": "いわ",
+    "word": "岩"
+  },
+  {
+    "kanji": "顔",
+    "writing_sentence": "（　）を あらう",
+    "writing_answer": "顔",
+    "reading_sentence": "顔を あらう",
+    "reading_answer": "かお",
+    "word": "顔"
+  },
+  {
+    "kanji": "汽",
+    "writing_sentence": "（　）が はしる",
+    "writing_answer": "汽車",
+    "reading_sentence": "汽車が はしる",
+    "reading_answer": "きしゃ",
+    "word": "汽車"
+  },
+  {
+    "kanji": "記",
+    "writing_sentence": "（　）を かく",
+    "writing_answer": "日記",
+    "reading_sentence": "日記を かく",
+    "reading_answer": "にっき",
+    "word": "日記"
+  },
+  {
+    "kanji": "帰",
+    "writing_sentence": "うちに （　）",
+    "writing_answer": "帰る",
+    "reading_sentence": "うちに 帰る",
+    "reading_answer": "かえる",
+    "word": "帰る"
+  },
+  {
+    "kanji": "弓",
+    "writing_sentence": "（　）を ひく",
+    "writing_answer": "弓",
+    "reading_sentence": "弓を ひく",
+    "reading_answer": "ゆみ",
+    "word": "弓"
+  },
+  {
+    "kanji": "牛",
+    "writing_sentence": "（　）を のむ",
+    "writing_answer": "牛乳",
+    "reading_sentence": "牛乳を のむ",
+    "reading_answer": "ぎゅうにゅう",
+    "word": "牛乳"
+  },
+  {
+    "kanji": "魚",
+    "writing_sentence": "（　）が およぐ",
+    "writing_answer": "魚",
+    "reading_sentence": "魚が およぐ",
+    "reading_answer": "さかな",
+    "word": "魚"
+  },
+  {
+    "kanji": "京",
+    "writing_sentence": "（　）に いく",
+    "writing_answer": "東京",
+    "reading_sentence": "東京に いく",
+    "reading_answer": "とうきょう",
+    "word": "東京"
+  },
+  {
+    "kanji": "強",
+    "writing_sentence": "（　）を する",
+    "writing_answer": "勉強",
+    "reading_sentence": "勉強を する",
+    "reading_answer": "べんきょう",
+    "word": "勉強"
+  },
+  {
+    "kanji": "教",
+    "writing_sentence": "先生が （　）",
+    "writing_answer": "教える",
+    "reading_sentence": "先生が 教える",
+    "reading_answer": "おしえる",
+    "word": "教える"
+  },
+  {
+    "kanji": "近",
+    "writing_sentence": "（　）の みせ",
+    "writing_answer": "近く",
+    "reading_sentence": "近くの みせ",
+    "reading_answer": "ちかく",
+    "word": "近く"
+  },
+  {
+    "kanji": "兄",
+    "writing_sentence": "お（　）さんに あう",
+    "writing_answer": "兄",
+    "reading_sentence": "お兄さんに あう",
+    "reading_answer": "あに",
+    "word": "兄"
+  },
+  {
+    "kanji": "形",
+    "writing_sentence": "丸い （　）",
+    "writing_answer": "形",
+    "reading_sentence": "丸い 形",
+    "reading_answer": "かたち",
+    "word": "形"
+  },
+  {
+    "kanji": "計",
+    "writing_sentence": "（　）を みる",
+    "writing_answer": "時計",
+    "reading_sentence": "時計を みる",
+    "reading_answer": "とけい",
+    "word": "時計"
+  },
+  {
+    "kanji": "元",
+    "writing_sentence": "（　）な こえ",
+    "writing_answer": "元気",
+    "reading_sentence": "元気な こえ",
+    "reading_answer": "げんき",
+    "word": "元気"
+  },
+  {
+    "kanji": "言",
+    "writing_sentence": "（　）を おぼえる",
+    "writing_answer": "言葉",
+    "reading_sentence": "言葉を おぼえる",
+    "reading_answer": "ことば",
+    "word": "言葉"
+  },
+  {
+    "kanji": "原",
+    "writing_sentence": "（　）に いく",
+    "writing_answer": "高原",
+    "reading_sentence": "高原に いく",
+    "reading_answer": "こうげん",
+    "word": "高原"
+  },
+  {
+    "kanji": "戸",
+    "writing_sentence": "（　）を あける",
+    "writing_answer": "戸",
+    "reading_sentence": "戸を あける",
+    "reading_answer": "と",
+    "word": "戸"
+  },
+  {
+    "kanji": "古",
+    "writing_sentence": "（　） 本",
+    "writing_answer": "古い",
+    "reading_sentence": "古い 本",
+    "reading_answer": "ふるい",
+    "word": "古い"
+  },
+  {
+    "kanji": "午",
+    "writing_sentence": "（　） じゅう",
+    "writing_answer": "午前",
+    "reading_sentence": "午前 じゅう",
+    "reading_answer": "ごぜん",
+    "word": "午前"
+  },
+  {
+    "kanji": "後",
+    "writing_sentence": "（　）に あそぶ",
+    "writing_answer": "午後",
+    "reading_sentence": "午後に あそぶ",
+    "reading_answer": "ごご",
+    "word": "午後"
+  },
+  {
+    "kanji": "語",
+    "writing_sentence": "（　）の べんきょう",
+    "writing_answer": "国語",
+    "reading_sentence": "国語の べんきょう",
+    "reading_answer": "こくご",
+    "word": "国語"
+  },
+  {
+    "kanji": "工",
+    "writing_sentence": "（　）を みる",
+    "writing_answer": "工場",
+    "reading_sentence": "工場を みる",
+    "reading_answer": "こうじょう",
+    "word": "工場"
+  },
+  {
+    "kanji": "公",
+    "writing_sentence": "（　）で あそぶ",
+    "writing_answer": "公園",
+    "reading_sentence": "公園で あそぶ",
+    "reading_answer": "こうえん",
+    "word": "公園"
+  },
+  {
+    "kanji": "広",
+    "writing_sentence": "（　） ところ",
+    "writing_answer": "広い",
+    "reading_sentence": "広い ところ",
+    "reading_answer": "ひろい",
+    "word": "広い"
+  },
+  {
+    "kanji": "交",
+    "writing_sentence": "（　）を わたる",
+    "writing_answer": "交差点",
+    "reading_sentence": "交差点を わたる",
+    "reading_answer": "こうさてん",
+    "word": "交差点"
+  },
+  {
+    "kanji": "光",
+    "writing_sentence": "太陽の （　）",
+    "writing_answer": "光",
+    "reading_sentence": "太陽の 光",
+    "reading_answer": "ひかり",
+    "word": "光"
+  },
+  {
+    "kanji": "考",
+    "writing_sentence": "よく （　）",
+    "writing_answer": "考える",
+    "reading_sentence": "よく 考える",
+    "reading_answer": "かんがえる",
+    "word": "考える"
+  },
+  {
+    "kanji": "行",
+    "writing_sentence": "学校に （　）",
+    "writing_answer": "行く",
+    "reading_sentence": "学校に 行く",
+    "reading_answer": "いく",
+    "word": "行く"
+  },
+  {
+    "kanji": "高",
+    "writing_sentence": "背が（　）",
+    "writing_answer": "高い",
+    "reading_sentence": "背が高い",
+    "reading_answer": "たかい",
+    "word": "高い"
+  },
+  {
+    "kanji": "黄",
+    "writing_sentence": "（　）い はな",
+    "writing_answer": "黄色",
+    "reading_sentence": "黄色い はな",
+    "reading_answer": "きいろ",
+    "word": "黄色"
+  },
+  {
+    "kanji": "合",
+    "writing_sentence": "声を （　）",
+    "writing_answer": "合わせる",
+    "reading_sentence": "声を 合わせる",
+    "reading_answer": "あわせる",
+    "word": "合わせる"
+  },
+  {
+    "kanji": "谷",
+    "writing_sentence": "（　）まの みず",
+    "writing_answer": "谷",
+    "reading_sentence": "谷まの みず",
+    "reading_answer": "たに",
+    "word": "谷"
+  },
+  {
+    "kanji": "国",
+    "writing_sentence": "日本という （　）",
+    "writing_answer": "国",
+    "reading_sentence": "日本という 国",
+    "reading_answer": "くに",
+    "word": "国"
+  },
+  {
+    "kanji": "黒",
+    "writing_sentence": "（　） ペン",
+    "writing_answer": "黒い",
+    "reading_sentence": "黒い ペン",
+    "reading_answer": "くろい",
+    "word": "黒い"
+  },
+  {
+    "kanji": "今",
+    "writing_sentence": "（　）の じかん",
+    "writing_answer": "今",
+    "reading_sentence": "今の じかん",
+    "reading_answer": "いま",
+    "word": "今"
+  },
+  {
+    "kanji": "才",
+    "writing_sentence": "天（　）（てんさい）",
+    "writing_answer": "才",
+    "reading_sentence": "天才（てんさい）",
+    "reading_answer": "さい",
+    "word": "才"
+  },
+  {
+    "kanji": "細",
+    "writing_sentence": "（　） みち",
+    "writing_answer": "細い",
+    "reading_sentence": "細い みち",
+    "reading_answer": "ほそい",
+    "word": "細い"
+  },
+  {
+    "kanji": "作",
+    "writing_sentence": "（　）を かく",
+    "writing_answer": "作文",
+    "reading_sentence": "作文を かく",
+    "reading_answer": "さくぶん",
+    "word": "作文"
+  },
+  {
+    "kanji": "算",
+    "writing_sentence": "（　）の べんきょう",
+    "writing_answer": "算数",
+    "reading_sentence": "算数の べんきょう",
+    "reading_answer": "さんすう",
+    "word": "算数"
+  },
+  {
+    "kanji": "止",
+    "writing_sentence": "車が （　）",
+    "writing_answer": "止まる",
+    "reading_sentence": "車が 止まる",
+    "reading_answer": "とまる",
+    "word": "止まる"
+  },
+  {
+    "kanji": "市",
+    "writing_sentence": "（　）やくしょに いく",
+    "writing_answer": "市",
+    "reading_sentence": "市やくしょに いく",
+    "reading_answer": "し",
+    "word": "市"
+  },
+  {
+    "kanji": "矢",
+    "writing_sentence": "弓と （　）",
+    "writing_answer": "矢",
+    "reading_sentence": "弓と 矢",
+    "reading_answer": "や",
+    "word": "矢"
+  },
+  {
+    "kanji": "姉",
+    "writing_sentence": "お（　）さんに あう",
+    "writing_answer": "姉",
+    "reading_sentence": "お姉さんに あう",
+    "reading_answer": "あね",
+    "word": "姉"
+  },
+  {
+    "kanji": "思",
+    "writing_sentence": "楽しいと （　）",
+    "writing_answer": "思う",
+    "reading_sentence": "楽しいと 思う",
+    "reading_answer": "おもう",
+    "word": "思う"
+  },
+  {
+    "kanji": "紙",
+    "writing_sentence": "折り（　）で おる",
+    "writing_answer": "紙",
+    "reading_sentence": "折り紙で おる",
+    "reading_answer": "かみ",
+    "word": "紙"
+  },
+  {
+    "kanji": "寺",
+    "writing_sentence": "お（　）に いく",
+    "writing_answer": "寺",
+    "reading_sentence": "お寺に いく",
+    "reading_answer": "てら",
+    "word": "寺"
+  },
+  {
+    "kanji": "自",
+    "writing_sentence": "（　）の なまえ",
+    "writing_answer": "自分",
+    "reading_sentence": "自分の なまえ",
+    "reading_answer": "じぶん",
+    "word": "自分"
+  },
+  {
+    "kanji": "時",
+    "writing_sentence": "（　）を まもる",
+    "writing_answer": "時間",
+    "reading_sentence": "時間を まもる",
+    "reading_answer": "じかん",
+    "word": "時間"
+  },
+  {
+    "kanji": "室",
+    "writing_sentence": "（　）の なか",
+    "writing_answer": "教室",
+    "reading_sentence": "教室の なか",
+    "reading_answer": "きょうしつ",
+    "word": "教室"
+  },
+  {
+    "kanji": "社",
+    "writing_sentence": "（　）に いく",
+    "writing_answer": "会社",
+    "reading_sentence": "会社に いく",
+    "reading_answer": "かいしゃ",
+    "word": "会社"
+  },
+  {
+    "kanji": "弱",
+    "writing_sentence": "（　） かぜ",
+    "writing_answer": "弱い",
+    "reading_sentence": "弱い かぜ",
+    "reading_answer": "よわい",
+    "word": "弱い"
+  },
+  {
+    "kanji": "首",
+    "writing_sentence": "（　）を もちあげる",
+    "writing_answer": "首",
+    "reading_sentence": "首を もちあげる",
+    "reading_answer": "くび",
+    "word": "首"
+  },
+  {
+    "kanji": "秋",
+    "writing_sentence": "（　）に なる",
+    "writing_answer": "秋",
+    "reading_sentence": "秋に なる",
+    "reading_answer": "あき",
+    "word": "秋"
+  },
+  {
+    "kanji": "週",
+    "writing_sentence": "今（　）の よてい",
+    "writing_answer": "週",
+    "reading_sentence": "今週の よてい",
+    "reading_answer": "しゅう",
+    "word": "週"
+  },
+  {
+    "kanji": "春",
+    "writing_sentence": "（　）が きた",
+    "writing_answer": "春",
+    "reading_sentence": "春が きた",
+    "reading_answer": "はる",
+    "word": "春"
+  },
+  {
+    "kanji": "書",
+    "writing_sentence": "（　）写の じかん",
+    "writing_answer": "書",
+    "reading_sentence": "書写の じかん",
+    "reading_answer": "しょ",
+    "word": "書"
+  },
+  {
+    "kanji": "少",
+    "writing_sentence": "（　） まって",
+    "writing_answer": "少し",
+    "reading_sentence": "少し まって",
+    "reading_answer": "すこし",
+    "word": "少し"
+  },
+  {
+    "kanji": "場",
+    "writing_sentence": "あそぶ （　）",
+    "writing_answer": "場所",
+    "reading_sentence": "あそぶ 場所",
+    "reading_answer": "ばしょ",
+    "word": "場所"
+  },
+  {
+    "kanji": "色",
+    "writing_sentence": "いろいろな （　）",
+    "writing_answer": "色",
+    "reading_sentence": "いろいろな 色",
+    "reading_answer": "いろ",
+    "word": "色"
+  },
+  {
+    "kanji": "食",
+    "writing_sentence": "ごはんを （　）",
+    "writing_answer": "食べる",
+    "reading_sentence": "ごはんを 食べる",
+    "reading_answer": "たべる",
+    "word": "食べる"
+  },
+  {
+    "kanji": "心",
+    "writing_sentence": "（　）が やさしい",
+    "writing_answer": "心",
+    "reading_sentence": "心が やさしい",
+    "reading_answer": "こころ",
+    "word": "心"
+  },
+  {
+    "kanji": "新",
+    "writing_sentence": "（　） 本",
+    "writing_answer": "新しい",
+    "reading_sentence": "新しい 本",
+    "reading_answer": "あたらしい",
+    "word": "新しい"
+  },
+  {
+    "kanji": "親",
+    "writing_sentence": "（　）と あそぶ",
+    "writing_answer": "親",
+    "reading_sentence": "親と あそぶ",
+    "reading_answer": "おや",
+    "word": "親"
+  },
+  {
+    "kanji": "図",
+    "writing_sentence": "（　）の じかん",
+    "writing_answer": "図工",
+    "reading_sentence": "図工の じかん",
+    "reading_answer": "ずこう",
+    "word": "図工"
+  },
+  {
+    "kanji": "数",
+    "writing_sentence": "（　）を かぞえる",
+    "writing_answer": "数字",
+    "reading_sentence": "数字を かぞえる",
+    "reading_answer": "すうじ",
+    "word": "数字"
+  },
+  {
+    "kanji": "西",
+    "writing_sentence": "（　）に しずむ 日",
+    "writing_answer": "西",
+    "reading_sentence": "西に しずむ 日",
+    "reading_answer": "にし",
+    "word": "西"
+  },
+  {
+    "kanji": "声",
+    "writing_sentence": "大きな （　）",
+    "writing_answer": "声",
+    "reading_sentence": "大きな 声",
+    "reading_answer": "こえ",
+    "word": "声"
+  },
+  {
+    "kanji": "星",
+    "writing_sentence": "（　）が きれい",
+    "writing_answer": "星",
+    "reading_sentence": "星が きれい",
+    "reading_answer": "ほし",
+    "word": "星"
+  },
+  {
+    "kanji": "晴",
+    "writing_sentence": "あしたは （　）",
+    "writing_answer": "晴れ",
+    "reading_sentence": "あしたは 晴れ",
+    "reading_answer": "はれ",
+    "word": "晴れ"
+  },
+  {
+    "kanji": "切",
+    "writing_sentence": "紙を （　）",
+    "writing_answer": "切る",
+    "reading_sentence": "紙を 切る",
+    "reading_answer": "きる",
+    "word": "切る"
+  },
+  {
+    "kanji": "雪",
+    "writing_sentence": "（　）が ふる",
+    "writing_answer": "雪",
+    "reading_sentence": "雪が ふる",
+    "reading_answer": "ゆき",
+    "word": "雪"
+  },
+  {
+    "kanji": "船",
+    "writing_sentence": "（　）に のる",
+    "writing_answer": "船",
+    "reading_sentence": "船に のる",
+    "reading_answer": "ふね",
+    "word": "船"
+  },
+  {
+    "kanji": "線",
+    "writing_sentence": "直（　）を ひく",
+    "writing_answer": "線",
+    "reading_sentence": "直線を ひく",
+    "reading_answer": "せん",
+    "word": "線"
+  },
+  {
+    "kanji": "前",
+    "writing_sentence": "名（　）を かく",
+    "writing_answer": "前",
+    "reading_sentence": "名前を かく",
+    "reading_answer": "まえ",
+    "word": "前"
+  },
+  {
+    "kanji": "組",
+    "writing_sentence": "一（　）の ともだち",
+    "writing_answer": "組",
+    "reading_sentence": "一組の ともだち",
+    "reading_answer": "くみ",
+    "word": "組"
+  },
+  {
+    "kanji": "走",
+    "writing_sentence": "早く （　）",
+    "writing_answer": "走る",
+    "reading_sentence": "早く 走る",
+    "reading_answer": "はしる",
+    "word": "走る"
+  },
+  {
+    "kanji": "多",
+    "writing_sentence": "友達が（　）",
+    "writing_answer": "多い",
+    "reading_sentence": "友達が多い",
+    "reading_answer": "おおい",
+    "word": "多い"
+  },
+  {
+    "kanji": "太",
+    "writing_sentence": "（　） ひも",
+    "writing_answer": "太い",
+    "reading_sentence": "太い ひも",
+    "reading_answer": "ふとい",
+    "word": "太い"
+  },
+  {
+    "kanji": "体",
+    "writing_sentence": "（　）を 動かす",
+    "writing_answer": "体",
+    "reading_sentence": "体を 動かす",
+    "reading_answer": "からだ",
+    "word": "体"
+  },
+  {
+    "kanji": "台",
+    "writing_sentence": "（　）どころに いく",
+    "writing_answer": "台",
+    "reading_sentence": "台どころに いく",
+    "reading_answer": "だい",
+    "word": "台"
+  },
+  {
+    "kanji": "地",
+    "writing_sentence": "（　）を みる",
+    "writing_answer": "地面",
+    "reading_sentence": "地面を みる",
+    "reading_answer": "じめん",
+    "word": "地面"
+  },
+  {
+    "kanji": "池",
+    "writing_sentence": "（　）の さかな",
+    "writing_answer": "池",
+    "reading_sentence": "池の さかな",
+    "reading_answer": "いけ",
+    "word": "池"
+  },
+  {
+    "kanji": "知",
+    "writing_sentence": "名前を （　）",
+    "writing_answer": "知る",
+    "reading_sentence": "名前を 知る",
+    "reading_answer": "しる",
+    "word": "知る"
+  },
+  {
+    "kanji": "茶",
+    "writing_sentence": "お（　）を のむ",
+    "writing_answer": "茶",
+    "reading_sentence": "お茶を のむ",
+    "reading_answer": "ちゃ",
+    "word": "茶"
+  },
+  {
+    "kanji": "昼",
+    "writing_sentence": "お（　）ごはん",
+    "writing_answer": "昼",
+    "reading_sentence": "お昼ごはん",
+    "reading_answer": "ひる",
+    "word": "昼"
+  },
+  {
+    "kanji": "長",
+    "writing_sentence": "道が （　）",
+    "writing_answer": "長い",
+    "reading_sentence": "道が 長い",
+    "reading_answer": "ながい",
+    "word": "長い"
+  },
+  {
+    "kanji": "鳥",
+    "writing_sentence": "（　）が とぶ",
+    "writing_answer": "鳥",
+    "reading_sentence": "鳥が とぶ",
+    "reading_answer": "とり",
+    "word": "鳥"
+  },
+  {
+    "kanji": "朝",
+    "writing_sentence": "（　）ごはんを たべる",
+    "writing_answer": "朝",
+    "reading_sentence": "朝ごはんを たべる",
+    "reading_answer": "あさ",
+    "word": "朝"
+  },
+  {
+    "kanji": "直",
+    "writing_sentence": "（　）して あげる",
+    "writing_answer": "直",
+    "reading_sentence": "直して あげる",
+    "reading_answer": "なおす",
+    "word": "直"
+  },
+  {
+    "kanji": "通",
+    "writing_sentence": "道を （　）",
+    "writing_answer": "通る",
+    "reading_sentence": "道を 通る",
+    "reading_answer": "とおる",
+    "word": "通る"
+  },
+  {
+    "kanji": "弟",
+    "writing_sentence": "（　）と あそぶ",
+    "writing_answer": "弟",
+    "reading_sentence": "弟と あそぶ",
+    "reading_answer": "おとうと",
+    "word": "弟"
+  },
+  {
+    "kanji": "店",
+    "writing_sentence": "お（　）に いく",
+    "writing_answer": "店",
+    "reading_sentence": "お店に いく",
+    "reading_answer": "みせ",
+    "word": "店"
+  },
+  {
+    "kanji": "点",
+    "writing_sentence": "１００（　）を とる",
+    "writing_answer": "点",
+    "reading_sentence": "１００点を とる",
+    "reading_answer": "てん",
+    "word": "点"
+  },
+  {
+    "kanji": "電",
+    "writing_sentence": "（　）に のる",
+    "writing_answer": "電車",
+    "reading_sentence": "電車に のる",
+    "reading_answer": "でんしゃ",
+    "word": "電車"
+  },
+  {
+    "kanji": "刀",
+    "writing_sentence": "（　）を みる",
+    "writing_answer": "刀",
+    "reading_sentence": "刀を みる",
+    "reading_answer": "かたな",
+    "word": "刀"
+  },
+  {
+    "kanji": "冬",
+    "writing_sentence": "（　）休み",
+    "writing_answer": "冬",
+    "reading_sentence": "冬休み",
+    "reading_answer": "ふゆ",
+    "word": "冬"
+  },
+  {
+    "kanji": "当",
+    "writing_sentence": "当たりくじ",
+    "writing_answer": "当たる",
+    "reading_sentence": "当たりくじ",
+    "reading_answer": "あたる",
+    "word": "当たる"
+  },
+  {
+    "kanji": "東",
+    "writing_sentence": "（　）から のぼる 日",
+    "writing_answer": "東",
+    "reading_sentence": "東から のぼる 日",
+    "reading_answer": "ひがし",
+    "word": "東"
+  },
+  {
+    "kanji": "答",
+    "writing_sentence": "（　）を かく",
+    "writing_answer": "答え",
+    "reading_sentence": "答えを かく",
+    "reading_answer": "こたえ",
+    "word": "答え"
+  },
+  {
+    "kanji": "頭",
+    "writing_sentence": "（　）が いい",
+    "writing_answer": "頭",
+    "reading_sentence": "頭が いい",
+    "reading_answer": "あたま",
+    "word": "頭"
+  },
+  {
+    "kanji": "同",
+    "writing_sentence": "（　） 色",
+    "writing_answer": "同じ",
+    "reading_sentence": "同じ 色",
+    "reading_answer": "おなじ",
+    "word": "同じ"
+  },
+  {
+    "kanji": "道",
+    "writing_sentence": "（　）を 歩く",
+    "writing_answer": "道",
+    "reading_sentence": "道を 歩く",
+    "reading_answer": "みち",
+    "word": "道"
+  },
+  {
+    "kanji": "読",
+    "writing_sentence": "本を （　）",
+    "writing_answer": "読む",
+    "reading_sentence": "本を 読む",
+    "reading_answer": "よむ",
+    "word": "読む"
+  },
+  {
+    "kanji": "内",
+    "writing_sentence": "校（　）そうじ",
+    "writing_answer": "内",
+    "reading_sentence": "校内そうじ",
+    "reading_answer": "ない",
+    "word": "内"
+  },
+  {
+    "kanji": "南",
+    "writing_sentence": "（　）の しま",
+    "writing_answer": "南",
+    "reading_sentence": "南の しま",
+    "reading_answer": "みなみ",
+    "word": "南"
+  },
+  {
+    "kanji": "肉",
+    "writing_sentence": "（　）を たべる",
+    "writing_answer": "肉",
+    "reading_sentence": "肉を たべる",
+    "reading_answer": "にく",
+    "word": "肉"
+  },
+  {
+    "kanji": "馬",
+    "writing_sentence": "（　）に のる",
+    "writing_answer": "馬",
+    "reading_sentence": "馬に のる",
+    "reading_answer": "うま",
+    "word": "馬"
+  },
+  {
+    "kanji": "売",
+    "writing_sentence": "おもちゃを （　）",
+    "writing_answer": "売る",
+    "reading_sentence": "おもちゃを 売る",
+    "reading_answer": "うる",
+    "word": "売る"
+  },
+  {
+    "kanji": "買",
+    "writing_sentence": "パンを （　）",
+    "writing_answer": "買う",
+    "reading_sentence": "パンを 買う",
+    "reading_answer": "かう",
+    "word": "買う"
+  },
+  {
+    "kanji": "麦",
+    "writing_sentence": "（　）ばたけ",
+    "writing_answer": "麦",
+    "reading_sentence": "麦ばたけ",
+    "reading_answer": "むぎ",
+    "word": "麦"
+  },
+  {
+    "kanji": "半",
+    "writing_sentence": "（　）分にする",
+    "writing_answer": "半",
+    "reading_sentence": "半分にする",
+    "reading_answer": "はん",
+    "word": "半"
+  },
+  {
+    "kanji": "番",
+    "writing_sentence": "一（　） はやい",
+    "writing_answer": "番",
+    "reading_sentence": "一番 はやい",
+    "reading_answer": "ばん",
+    "word": "番"
+  },
+  {
+    "kanji": "父",
+    "writing_sentence": "お（　）さんと あそぶ",
+    "writing_answer": "父",
+    "reading_sentence": "お父さんと あそぶ",
+    "reading_answer": "ちち",
+    "word": "父"
+  },
+  {
+    "kanji": "風",
+    "writing_sentence": "（　）が ふく",
+    "writing_answer": "風",
+    "reading_sentence": "風が ふく",
+    "reading_answer": "かぜ",
+    "word": "風"
+  },
+  {
+    "kanji": "分",
+    "writing_sentence": "半（　）こ",
+    "writing_answer": "分",
+    "reading_sentence": "半分こ",
+    "reading_answer": "ぶん",
+    "word": "分"
+  },
+  {
+    "kanji": "聞",
+    "writing_sentence": "話を （　）",
+    "writing_answer": "聞く",
+    "reading_sentence": "話を 聞く",
+    "reading_answer": "きく",
+    "word": "聞く"
+  },
+  {
+    "kanji": "米",
+    "writing_sentence": "お（　）を たべる",
+    "writing_answer": "米",
+    "reading_sentence": "お米を たべる",
+    "reading_answer": "こめ",
+    "word": "米"
+  },
+  {
+    "kanji": "歩",
+    "writing_sentence": "（　）道を あるく",
+    "writing_answer": "歩",
+    "reading_sentence": "歩道を あるく",
+    "reading_answer": "ほ",
+    "word": "歩"
+  },
+  {
+    "kanji": "母",
+    "writing_sentence": "お（　）さんと あそぶ",
+    "writing_answer": "母",
+    "reading_sentence": "お母さんと あそぶ",
+    "reading_answer": "はは",
+    "word": "母"
+  },
+  {
+    "kanji": "方",
+    "writing_sentence": "あっちの （　）向",
+    "writing_answer": "方",
+    "reading_sentence": "あっちの 方向",
+    "reading_answer": "ほう",
+    "word": "方"
+  },
+  {
+    "kanji": "北",
+    "writing_sentence": "（　）の くに",
+    "writing_answer": "北",
+    "reading_sentence": "北の くに",
+    "reading_answer": "きた",
+    "word": "北"
+  },
+  {
+    "kanji": "毎",
+    "writing_sentence": "（　）日 べんきょう",
+    "writing_answer": "毎",
+    "reading_sentence": "毎日 べんきょう",
+    "reading_answer": "まい",
+    "word": "毎"
+  },
+  {
+    "kanji": "妹",
+    "writing_sentence": "（　）と あそぶ",
+    "writing_answer": "妹",
+    "reading_sentence": "妹と あそぶ",
+    "reading_answer": "いもうと",
+    "word": "妹"
+  },
+  {
+    "kanji": "万",
+    "writing_sentence": "（　）年筆（まんねんひつ）",
+    "writing_answer": "万",
+    "reading_sentence": "万年筆（まんねんひつ）",
+    "reading_answer": "まん",
+    "word": "万"
+  },
+  {
+    "kanji": "明",
+    "writing_sentence": "（　） へや",
+    "writing_answer": "明るい",
+    "reading_sentence": "明るい へや",
+    "reading_answer": "あかるい",
+    "word": "明るい"
+  },
+  {
+    "kanji": "鳴",
+    "writing_sentence": "鳥が （　）",
+    "writing_answer": "鳴く",
+    "reading_sentence": "鳥が 鳴く",
+    "reading_answer": "なく",
+    "word": "鳴く"
+  },
+  {
+    "kanji": "毛",
+    "writing_sentence": "（　）糸の ぼうし",
+    "writing_answer": "毛",
+    "reading_sentence": "毛糸の ぼうし",
+    "reading_answer": "け",
+    "word": "毛"
+  },
+  {
+    "kanji": "門",
+    "writing_sentence": "学校の （　）",
+    "writing_answer": "門",
+    "reading_sentence": "学校の 門",
+    "reading_answer": "もん",
+    "word": "門"
+  },
+  {
+    "kanji": "夜",
+    "writing_sentence": "（　）に なる",
+    "writing_answer": "夜",
+    "reading_sentence": "夜に なる",
+    "reading_answer": "よる",
+    "word": "夜"
+  },
+  {
+    "kanji": "野",
+    "writing_sentence": "（　）原で あそぶ",
+    "writing_answer": "野",
+    "reading_sentence": "野原で あそぶ",
+    "reading_answer": "の",
+    "word": "野"
+  },
+  {
+    "kanji": "友",
+    "writing_sentence": "（　）達と あそぶ",
+    "writing_answer": "友",
+    "reading_sentence": "友達と あそぶ",
+    "reading_answer": "とも",
+    "word": "友"
+  },
+  {
+    "kanji": "用",
+    "writing_sentence": "（　）事を すませる",
+    "writing_answer": "用",
+    "reading_sentence": "用事を すませる",
+    "reading_answer": "よう",
+    "word": "用"
+  },
+  {
+    "kanji": "曜",
+    "writing_sentence": "何（　）日ですか",
+    "writing_answer": "曜",
+    "reading_sentence": "何曜日ですか",
+    "reading_answer": "よう",
+    "word": "曜"
+  },
+  {
+    "kanji": "来",
+    "writing_sentence": "（　）週あう",
+    "writing_answer": "来",
+    "reading_sentence": "来週あう",
+    "reading_answer": "らい",
+    "word": "来"
+  },
+  {
+    "kanji": "里",
+    "writing_sentence": "ふる（　）（さと）",
+    "writing_answer": "里",
+    "reading_sentence": "ふる里（さと）",
+    "reading_answer": "さと",
+    "word": "里"
+  },
+  {
+    "kanji": "理",
+    "writing_sentence": "（　）科の 実験",
+    "writing_answer": "理",
+    "reading_sentence": "理科の 実験",
+    "reading_answer": "り",
+    "word": "理"
+  },
+  {
+    "kanji": "話",
+    "writing_sentence": "（　）を する",
+    "writing_answer": "話",
+    "reading_sentence": "話を する",
+    "reading_answer": "はな",
+    "word": "話"
+  }
+]
